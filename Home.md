@@ -1,3 +1,6 @@
+## General Information
+- this template bootstraps your [Godot](https://godotengine.org/) project using [Rust](https://www.rust-lang.org/) as your primary language for development.
+
 ## Setup
 - make sure you have [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) installed.
 
