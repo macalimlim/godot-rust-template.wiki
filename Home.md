@@ -1,3 +1,6 @@
+# godot-rust-template
+> Create games with Godot game engine using the Rust programming language! 
+
 ## General Information
 - this template bootstraps your [Godot](https://godotengine.org/) project using [Rust](https://www.rust-lang.org/) as your primary language for development.
 
@@ -13,4 +16,7 @@ $ make run
 ```
 - enjoy! :godmode:
 
-PRs are welcome!
+## Contact
+Michael Angelo Calimlim <macalimlim@gmail.com>
+
+PRs are welcome! :smile: 
