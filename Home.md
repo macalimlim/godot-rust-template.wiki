@@ -10,7 +10,7 @@
 ## Usage
 - run this commands on your terminal
 ```shell
-$ cargo generate --git https://github.com/macalimlim/godot-rust-template --name my-awesome-game
+$ cargo generate --git https://github.com/godot-rust/godot-rust-template --name my-awesome-game
 $ cd my-awesome-game
 $ make run
 ```
