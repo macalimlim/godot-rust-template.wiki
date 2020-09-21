@@ -16,7 +16,8 @@ $ make run
 ```
 - enjoy! :godmode:
 
-## Contact
-Michael Angelo Calimlim <macalimlim@gmail.com>
+## Contributing
+PRs are welcome! :smile:, please see the [contribution guidelines](https://github.com/godot-rust/godot-rust/blob/master/CONTRIBUTING.md)
 
-PRs are welcome! :smile: 
+## License
+[MIT License](https://github.com/godot-rust/godot-rust-template/blob/master/LICENSE)
