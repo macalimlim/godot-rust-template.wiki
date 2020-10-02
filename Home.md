@@ -16,6 +16,8 @@ $ make run
 ```
 - enjoy! :godmode:
 
+> Please take note that it also generates a `export_presets.cfg` file for you, you might want to put that on `.gitignore` if you are planning to put confidential data in it...
+
 ## Contributing
 PRs are welcome! :smile:, please see the [contribution guidelines](https://github.com/godot-rust/godot-rust/blob/master/CONTRIBUTING.md)
 
