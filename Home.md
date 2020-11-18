@@ -18,6 +18,54 @@ $ make run
 
 > Please take note that it also generates a `export_presets.cfg` file for you, you might want to put that on `.gitignore` if you are planning to put confidential data in it...
 
+## Building and Exporting
+
+These commands allows you to `build` the library and `export` it to a game.
+
+### for Linux
+
+```shell
+$ build-i686-unknown-linux-gnu-debug
+$ export-i686-unknown-linux-gnu-debug
+
+$ build-i686-unknown-linux-gnu-release
+$ export-i686-unknown-linux-gnu-release
+
+$ build-x86_64-unknown-linux-gnu-debug
+$ export-x86_64-unknown-linux-gnu-debug
+
+$ build-x86_64-unknown-linux-gnu-release
+$ export-x86_64-unknown-linux-gnu-release
+```
+
+### for Android
+
+```shell
+$ build-aarch64-linux-android-debug
+$ export-aarch64-linux-android-debug
+
+$ build-aarch64-linux-android-release
+$ export-aarch64-linux-android-release
+
+$ build-armv7-linux-androideabi-debug
+$ export-armv7-linux-androideabi-debug
+
+$ build-armv7-linux-androideabi-release
+$ export-armv7-linux-androideabi-release
+
+$ build-i686-linux-android-debug
+$ export-i686-linux-android-debug
+
+$ build-i686-linux-android-release
+$ export-i686-linux-android-release
+
+$ build-x86_64-linux-android-debug
+$ export-x86_64-linux-android-debug
+
+$ build-x86_64-linux-android-release
+$ export-x86_64-linux-android-release
+```
+
 ## Contributing
 PRs are welcome! :smile:, please see the [contribution guidelines](https://github.com/godot-rust/godot-rust/blob/master/CONTRIBUTING.md)
 
