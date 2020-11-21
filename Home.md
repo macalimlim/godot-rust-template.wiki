@@ -25,22 +25,27 @@ These commands allows you to `build` the library and `export` it to a game.
 ### for Linux
 
 ```shell
-$ build-i686-unknown-linux-gnu-debug
-$ export-i686-unknown-linux-gnu-debug
+$ make build-i686-unknown-linux-gnu-debug
+$ make export-i686-unknown-linux-gnu-debug
 
-$ build-i686-unknown-linux-gnu-release
-$ export-i686-unknown-linux-gnu-release
+$ make build-i686-unknown-linux-gnu-release
+$ make export-i686-unknown-linux-gnu-release
 
-$ build-x86_64-unknown-linux-gnu-debug
-$ export-x86_64-unknown-linux-gnu-debug
+$ make build-x86_64-unknown-linux-gnu-debug
+$ make export-x86_64-unknown-linux-gnu-debug
 
-$ build-x86_64-unknown-linux-gnu-release
-$ export-x86_64-unknown-linux-gnu-release
+$ make build-x86_64-unknown-linux-gnu-release
+$ make export-x86_64-unknown-linux-gnu-release
 ```
 
 ### for Android
 
+To be able to deploy the game to your phone or publish it to Google Play, keystore files must be created first.
+
 ```shell
+$ make create-debug-keystore
+$ make create-release-keystore
+
 $ build-aarch64-linux-android-debug
 $ export-aarch64-linux-android-debug
 
