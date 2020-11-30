@@ -46,29 +46,29 @@ To be able to deploy the game to your phone or publish it to Google Play, keysto
 $ make create-debug-keystore
 $ make create-release-keystore
 
-$ build-aarch64-linux-android-debug
-$ export-aarch64-linux-android-debug
+$ make build-aarch64-linux-android-debug
+$ make export-aarch64-linux-android-debug
 
-$ build-aarch64-linux-android-release
-$ export-aarch64-linux-android-release
+$ make build-aarch64-linux-android-release
+$ make export-aarch64-linux-android-release
 
-$ build-armv7-linux-androideabi-debug
-$ export-armv7-linux-androideabi-debug
+$ make build-armv7-linux-androideabi-debug
+$ make export-armv7-linux-androideabi-debug
 
-$ build-armv7-linux-androideabi-release
-$ export-armv7-linux-androideabi-release
+$ make build-armv7-linux-androideabi-release
+$ make export-armv7-linux-androideabi-release
 
-$ build-i686-linux-android-debug
-$ export-i686-linux-android-debug
+$ make build-i686-linux-android-debug
+$ make export-i686-linux-android-debug
 
-$ build-i686-linux-android-release
-$ export-i686-linux-android-release
+$ make build-i686-linux-android-release
+$ make export-i686-linux-android-release
 
-$ build-x86_64-linux-android-debug
-$ export-x86_64-linux-android-debug
+$ make build-x86_64-linux-android-debug
+$ make export-x86_64-linux-android-debug
 
-$ build-x86_64-linux-android-release
-$ export-x86_64-linux-android-release
+$ make build-x86_64-linux-android-release
+$ make export-x86_64-linux-android-release
 ```
 
 ## Contributing
