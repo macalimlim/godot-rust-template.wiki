@@ -71,6 +71,18 @@ $ make build-x86_64-linux-android-release
 $ make export-x86_64-linux-android-release
 ```
 
+### for MacOS
+
+to follow...
+
+### for iOS
+
+to follow...
+
+### for Windows
+
+to follow...
+
 ## Contributing
 PRs are welcome! :smile:, please see the [contribution guidelines](https://github.com/godot-rust/godot-rust/blob/master/CONTRIBUTING.md)
 
