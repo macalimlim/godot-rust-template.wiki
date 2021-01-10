@@ -73,7 +73,13 @@ $ make export-x86_64-linux-android-release
 
 ### for MacOS
 
-to follow...
+```shell
+$ make build-x86_64-apple-darwin-debug
+$ make export-x86_64-apple-darwin-debug
+
+$ make build-x86_64-apple-darwin-release
+$ make export-x86_64-apple-darwin-release
+```
 
 ### for iOS
 
