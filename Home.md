@@ -7,6 +7,23 @@
 ## Setup
 - make sure you have [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) installed.
 
+### On Linux
+-  By default (almost) everything works as expected, proceed to [Usage](#usage)
+
+### On MacOS X
+- Additional steps have to be taken in order for the template to work
+```shell
+$ brew install coreutils
+```
+- Put the `/usr/local/opt/coreutils/libexec/gnubin` at the top of `/etc/paths` file
+- Depending how you installed Godot (by using brew or downloaded godot from the main website), symlink it in the `/usrlocal/bin` folder. For example...
+```shell
+$ sudo ln -s /usr/local/Caskroom/godot/3.2.3/Godot.app/Contents/MacOS/Godot /usr/local/bin/godot
+```
+
+### On Windows
+- To follow...
+
 ## Usage
 - run this commands on your terminal
 ```shell
