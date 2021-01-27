@@ -6,17 +6,22 @@
 
 ## Setup
 - make sure you have [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) installed.
+- install [Godot](https://godotengine.org/downloads)
 
 ### On Linux
--  By default (almost) everything works as expected, proceed to [Usage](#usage)
+- The binary `godot` should be visible on $PATH, if not then depending how you installed Godot (by using your distro's package manager or downloaded godot from the main website), symlink it in the `/usr/local/bin` folder. For example...
+```shell
+$ sudo ln -s /path/to/where/its/installed/Godot /usr/local/bin/godot
+```
 
 ### On MacOS X
-- Additional steps have to be taken in order for the template to work
+- Install Xcode via the App Store
 ```shell
+$ sudo xcode-select --switch /Applications/Xcode.app
 $ brew install coreutils
 ```
-- Put the `/usr/local/opt/coreutils/libexec/gnubin` at the top of `/etc/paths` file
-- Depending how you installed Godot (by using brew or downloaded godot from the main website), symlink it in the `/usrlocal/bin` folder. For example...
+- Put `/usr/local/opt/coreutils/libexec/gnubin` at the top of `/etc/paths` file
+- The binary `godot` should be visible on $PATH, if not then depending how you installed Godot (by using brew or downloaded godot from the main website), symlink it in the `/usr/local/bin` folder. For example...
 ```shell
 $ sudo ln -s /usr/local/Caskroom/godot/3.2.3/Godot.app/Contents/MacOS/Godot /usr/local/bin/godot
 ```
