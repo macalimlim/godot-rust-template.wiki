@@ -105,7 +105,13 @@ $ make export-x86_64-apple-darwin-release
 
 ### for iOS
 
-to follow...
+```shell
+$ make build-aarch64-apple-ios-debug
+$ make export-aarch64-apple-ios-debug
+
+$ make build-aarch64-apple-ios-release
+$ make export-aarch64-apple-ios-release
+```
 
 ### for Windows
 
