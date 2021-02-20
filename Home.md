@@ -9,7 +9,7 @@
 - install [Godot](https://godotengine.org/downloads)
 
 ### On Linux
-- The binary `godot` should be visible on $PATH, if not then depending how you installed Godot (by using your distro's package manager or downloaded godot from the main website), symlink it in the `/usr/local/bin` folder. For example...
+- The binary `godot` should be visible on `$PATH`, if not then depending how you installed Godot (by using your distro's package manager or downloaded godot from the main website), symlink it in the `/usr/local/bin` folder. For example...
 ```shell
 $ sudo ln -s /path/to/where/its/installed/Godot /usr/local/bin/godot
 ```
@@ -21,13 +21,25 @@ $ sudo xcode-select --switch /Applications/Xcode.app
 $ brew install coreutils
 ```
 - Put `/usr/local/opt/coreutils/libexec/gnubin` at the top of `/etc/paths` file
-- The binary `godot` should be visible on $PATH, if not then depending how you installed Godot (by using brew or downloaded godot from the main website), symlink it in the `/usr/local/bin` folder. For example...
+- The binary `godot` should be visible on `$PATH`, if not then depending how you installed Godot (by using brew or downloaded godot from the main website), symlink it in the `/usr/local/bin` folder. For example...
 ```shell
 $ sudo ln -s /usr/local/Caskroom/godot/3.2.3/Godot.app/Contents/MacOS/Godot /usr/local/bin/godot
 ```
 
 ### On Windows
-- To follow...
+- Install make
+```shell
+> choco install make
+```
+- Install coreutils from chocolatey
+```shell
+> choco install gnuwin32-coreutils.install
+````
+-  Then add C:\Program Files (x86)\GnuWin32\bin to `$Path`
+- The binary `godot` should be visible on `$Path`, if not then depending how you installed Godot (by using choco or downloaded godot from the main website), symlink it in the `C:\ProgramData\chocolatey\bin` folder. For example...
+```shell
+$ mklink C:\ProgramData\chocolatey\bin\godot C:\path\to\where\godot\is\installed\godot.exe
+```
 
 ## Usage
 - run this commands on your terminal
@@ -39,7 +51,7 @@ $ make run
 - enjoy! :godmode:
 
 > Please take note that it also generates a `export_presets.cfg` file for you, you might want to put that on `.gitignore` if you are planning to put confidential data in it...
-
+C:\ProgramData\chocolatey\bin
 ## Building and Exporting
 
 These commands allows you to `build` the library and `export` it to a game.
@@ -114,8 +126,31 @@ $ make export-aarch64-apple-ios-release
 ```
 
 ### for Windows
+```shell
+> make build-i686-pc-windows-gnu-debug
+> make export-i686-pc-windows-gnu-debug
 
-to follow...
+> make build-i686-pc-windows-gnu-release
+> make export-i686-pc-windows-gnu-release
+
+> make build-x86_64-pc-windows-gnu-debug
+> make export-x86_64-pc-windows-gnu-debug
+
+> make build-x86_64-pc-windows-gnu-release
+> make export-x86_64-pc-windows-gnu-release
+
+> make build-i686-pc-windows-msvc-debug
+> make export-i686-pc-windows-msvc-debug
+
+> make build-i686-pc-windows-msvc-release
+> make export-i686-pc-windows-msvc-release
+
+> make build-x86_64-pc-windows-msvc-debug
+> make export-x86_64-pc-windows-msvc-debug
+
+> make build-x86_64-pc-windows-msvc-release
+> make export-x86_64-pc-windows-msvc-release
+```
 
 ## Contributing
 PRs are welcome! :smile:, please see the [contribution guidelines](https://github.com/godot-rust/godot-rust/blob/master/CONTRIBUTING.md)
