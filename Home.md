@@ -152,6 +152,8 @@ $ make export-aarch64-apple-ios-release
 > make export-x86_64-pc-windows-msvc-release
 ```
 
+> Please take note that in the run target of the Makefile, remove the make command of the windows toolchain that you will **not** use (either msvc or gcc) and then in the godot/native/game.gdnlib file, comment/uncomment the Windows entry accordingly.
+
 ## Contributing
 PRs are welcome! :smile:, please see the [contribution guidelines](https://github.com/godot-rust/godot-rust/blob/master/CONTRIBUTING.md)
 
