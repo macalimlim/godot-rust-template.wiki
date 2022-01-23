@@ -13,7 +13,7 @@
 ```shell
 $ cargo generate --git https://github.com/godot-rust/godot-rust-template --name my-awesome-game
 $ cd my-awesome-game
-$ make run
+$ cargo make run
 ```
 - enjoy! :godmode:
 
