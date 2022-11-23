@@ -5,13 +5,13 @@
 - this template bootstraps your [Godot](https://godotengine.org/) project using [Rust](https://www.rust-lang.org/) as your primary language for development.
 
 ## Setup
-- make sure you have [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) and [cargo-make](https://github.com/sagiegurari/cargo-make) installed.
+- make sure you have the latest [cargo-generate](https://github.com/ashleygwilliams/cargo-generate) and [cargo-make](https://github.com/sagiegurari/cargo-make) installed.
 - install [Godot](https://godotengine.org/downloads)
 
 ## Usage
 - run this commands on your terminal
 ```shell
-$ cargo generate --git https://github.com/macalimlim/godot-rust-template --name my-awesome-game
+$ cargo generate --git https://github.com/macalimlim/godot-rust-template --tag v1.0.0 --name my-awesome-game
 $ cd my-awesome-game
 $ cargo make run
 ```
