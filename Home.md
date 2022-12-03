@@ -11,7 +11,7 @@
 ## Usage
 - run this commands on your terminal
 ```shell
-$ cargo generate --git https://github.com/macalimlim/godot-rust-template --tag v1.0.0 --name my-awesome-game
+$ cargo generate --git https://github.com/macalimlim/godot-rust-template --tag v1.1.0 --name my-awesome-game
 $ cd my-awesome-game
 $ cargo make run
 ```
