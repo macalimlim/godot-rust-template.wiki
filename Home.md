@@ -94,6 +94,8 @@ $ cargo make export-aarch64-apple-ios-release
 
 ### for Windows
 ```shell
+> cargo make switch-gdnlib-msvc-to-gnu-entry
+
 > cargo make build-i686-pc-windows-gnu-debug
 > cargo make export-i686-pc-windows-gnu-debug
 
@@ -105,6 +107,8 @@ $ cargo make export-aarch64-apple-ios-release
 
 > cargo make build-x86_64-pc-windows-gnu-release
 > cargo make export-x86_64-pc-windows-gnu-release
+
+> cargo make switch-gdnlib-gnu-to-msvc-entry
 
 > cargo make build-i686-pc-windows-msvc-debug
 > cargo make export-i686-pc-windows-msvc-debug
